@@ -1,0 +1,1 @@
+export const API_URL = 'https://wmt-app-backend.genceed.com';
